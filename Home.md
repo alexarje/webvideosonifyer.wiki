@@ -1,6 +1,4 @@
-## Web Video Sonifyer Wiki
-
-This wiki contains technical documentation for the **Web Video Sonifyer** web app.
+This wiki contains technical documentation for the [Web Video Sonifyer](https://alexarje.github.io/webvideosonifyer/) web app.
 
 ### Pages
 
