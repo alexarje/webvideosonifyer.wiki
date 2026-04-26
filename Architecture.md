@@ -1,5 +1,3 @@
-## Architecture
-
 Web Video Sonifyer is a single-page static app. There is no build step and no external runtime dependencies.
 
 ### Components
