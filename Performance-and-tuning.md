@@ -1,5 +1,3 @@
-## Performance and tuning
-
 ### CPU usage
 
 Main CPU cost is:
@@ -11,7 +9,7 @@ Main CPU cost is:
 ### Controls that affect performance
 
 - **FFT size**: larger \(N\) increases worklet cost and latency.
-- **Columns per second**: higher analysis rate increases pixel processing and message traffic.
+- **Columns per second**: A higher analysis rate increases pixel processing and message traffic.
 
 ### Suggested starting points
 
