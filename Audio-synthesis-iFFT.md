@@ -1,6 +1,6 @@
 ## Audio synthesis (iFFT)
 
-The audio engine turns a motion vector into sound by treating it as a magnitude spectrum and performing an **inverse FFT**.
+The audio engine turns a motion vector into sound by treating it as a magnitude spectrum and performing an inverse FFT.
 
 ### Overview
 
@@ -25,7 +25,7 @@ The app restricts synthesis to a user-selected frequency range (UI: “Min frequ
 
 ### “Bottom = low frequency” mapping
 
-Motion values are mapped to bins such that **low frequencies correspond to the bottom of the motiongram display** (larger row index).
+Motion values are mapped to bins such that low frequencies correspond to the bottom of the motiongram display (larger row index).
 
 ### Random phase
 

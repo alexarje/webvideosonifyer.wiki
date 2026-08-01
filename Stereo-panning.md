@@ -4,7 +4,7 @@ The app derives stereo position from where motion occurs in the image.
 
 ### Horizontal motion vector
 
-In addition to the main row motion vector (Y), we compute a **column motion vector (X)**: one value per x-column (averaged across rows).
+In addition to the main row motion vector (Y), we compute a column motion vector (X): one value per x-column (averaged across rows).
 
 This is shown as the secondary visualization canvas (`motiongramX`).
 
@@ -23,8 +23,8 @@ Then pan is:
 
 So:
 
-- motion mostly on the **left** → pan near \(-1\)
-- motion mostly on the **right** → pan near \(+1\)
+- motion mostly on the left → pan near \(-1\)
+- motion mostly on the right → pan near \(+1\)
 
 ### Equal-power panning
 
