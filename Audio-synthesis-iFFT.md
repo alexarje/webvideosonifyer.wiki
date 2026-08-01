@@ -1,4 +1,4 @@
-The audio engine turns a motion vector into sound by treating it as a magnitude spectrum and performing an **inverse FFT**.
+The audio engine turns a motion vector into sound by treating it as a magnitude spectrum and performing an inverse FFT.
 
 ### Overview
 

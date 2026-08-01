@@ -1,10 +1,10 @@
-The app is designed to be **quiet when you’re still**.
+The app is designed to be quiet when you’re still.
 
 Each analysis tick, the UI thread computes a motion “level” from the row motion vector (a peak-weighted metric that still counts sparse motion). That value is sent to the audio worklet.
 
 In the worklet:
 
-- If motion level is below the **Silence threshold**, output is gated toward 0.
+- If motion level is below the Silence threshold, output is gated toward 0.
 - If the motion level is above the threshold, the output gain increases smoothly.
 
 ### Smoothing/envelopes
