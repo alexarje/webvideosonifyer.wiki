@@ -1,6 +1,4 @@
-## Motion extraction
-
-The app uses a simple, fast motion metric: frame differencing.
+The app uses a simple, fast motion metric: *frame differencing*.
 
 ### Processing resolution
 
