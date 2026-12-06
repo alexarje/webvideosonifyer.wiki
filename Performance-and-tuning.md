@@ -1,6 +1,6 @@
 ### CPU usage
 
-Main CPU cost is:
+The main CPU costs are:
 
 - reading pixels (`getImageData`) on the processing canvas
 - per-pixel differencing

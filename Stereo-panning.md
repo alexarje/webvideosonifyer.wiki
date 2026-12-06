@@ -2,13 +2,13 @@ The app derives stereo position from where motion occurs in the image.
 
 ### Horizontal motion vector
 
-In addition to the main row motion vector (Y), we compute a column motion vector (X): one value per x-column (averaged across rows).
+In addition to the main row motion vector (Y), the app computes a column motion vector (X): one value per x-column (averaged across rows).
 
 This is shown as the secondary visualisation canvas (`motiongramX`).
 
 ### Pan value
 
-We compute left vs right motion energy:
+The left and right motion energy are:
 
 - \(L = \sum_{x < W/2} v_x\)
 - \(R = \sum_{x \ge W/2} v_x\)
@@ -31,4 +31,4 @@ Stereo output uses equal-power panning (to keep perceived loudness more consiste
 - map pan \([-1,1]\) to angle \([0,\pi/2]\)
 - \(g_L = \cos(\theta)\), \(g_R = \sin(\theta)\)
 
-Pan is smoothed in the worklet so it doesn’t jump abruptly.
+Pan is smoothed in the worklet so that it does not jump abruptly.

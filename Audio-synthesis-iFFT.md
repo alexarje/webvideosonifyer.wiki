@@ -2,7 +2,7 @@ The audio engine turns a motion vector into sound by treating it as a magnitude 
 
 ### Overview
 
-For each analysis tick, we create a spectrum:
+Each analysis tick creates a spectrum:
 
 - Choose an FFT size \(N\) (power of 2)
 - Select a frequency band \([f_\text{min}, f_\text{max}]\)
@@ -27,7 +27,7 @@ Motion values are mapped to bins such that low frequencies correspond to the bot
 
 ### Random phase
 
-Random phase makes the output more noise-like/complex and avoids some fixed-phase artifacts that can sound like a constant tone. It also means the synthesis is “texture-like” rather than pitch-stable.
+Random phase makes the output more noise-like/complex and avoids some fixed-phase artefacts that can sound like a constant tone. It also makes the synthesis “texture-like” and not pitch-stable.
 
 ### Overlap-add
 

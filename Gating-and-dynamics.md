@@ -1,4 +1,4 @@
-The app is designed to be quiet when you’re still.
+The app is quiet when there is no motion in front of the camera.
 
 Each analysis tick, the UI thread computes a motion “level” from the row motion vector (a peak-weighted metric that still counts sparse motion). That value is sent to the audio worklet.
 

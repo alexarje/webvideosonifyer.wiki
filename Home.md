@@ -1,4 +1,4 @@
-This wiki contains technical documentation for the [Web Video Sonifyer](https://alexarje.github.io/webvideosonifyer/) web app.
+[Web Video Sonifyer](https://alexarje.github.io/webvideosonifyer/) is a web app that turns the motion in a webcam image into sound.
 
 ### Pages
 
@@ -6,7 +6,7 @@ This wiki contains technical documentation for the [Web Video Sonifyer](https://
 - [Architecture](Architecture): modules, data flow, timing
 - [Motion extraction](Motion-extraction): frame differencing and motion vectors
 - [Audio synthesis (iFFT)](Audio-synthesis-iFFT): spectrum mapping, iFFT, overlap-add
-- [Gating + dynamics](Gating-and-dynamics): silence threshold, envelopes, loudness behavior
+- [Gating + dynamics](Gating-and-dynamics): silence threshold, envelopes, loudness behaviour
 - [Stereo panning](Stereo-panning): horizontal motiongram and equal-power panning
 - [Performance + tuning](Performance-and-tuning): trade-offs and tips
 

@@ -1,4 +1,4 @@
-The app uses a simple, fast motion metric: *frame differencing*.
+The app measures motion by *frame differencing*, which is fast to compute.
 
 ### Processing resolution
 
@@ -28,6 +28,6 @@ Both vectors are then:
 
 If Mirror video is enabled, the preview canvas and the processing canvas are both mirrored, so:
 
-- what you see matches what the analysis “sees”
+- the displayed image matches what the analysis “sees”
 - the left/right panning stays consistent with the displayed image
 

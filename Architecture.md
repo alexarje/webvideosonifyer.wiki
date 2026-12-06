@@ -10,13 +10,13 @@ Web Video Sonifyer is a single-page static app. There is no build step and no ex
 ### Data flow (per analysis tick)
 
 1. A new video frame is drawn to a small processing canvas (downscaled).
-2. We compute frame difference vs the previous frame (per pixel).
+2. The difference from the previous frame is computed per pixel.
 3. The per-pixel differences are accumulated into:
    - Row motion vector (one value per y-row): used for the primary motiongram + audio spectrum mapping
    - Column motion vector (one value per x-column): used for a secondary motiongram + stereo panning
 4. UI canvases scroll and draw the newest “column” at the right edge.
 5. The motion vector + derived features (motion level, pan) are posted to the AudioWorklet.
-6. The worklet synthesizes a short iFFT frame and overlap-adds it into an internal ring buffer.
+6. The worklet synthesises a short iFFT frame and overlap-adds it into an internal ring buffer.
 7. The audio callback outputs audio continuously, applying equal-power panning in stereo.
 
 ### Timing
